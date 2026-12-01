@@ -2,6 +2,10 @@
 
 Istoricul fazelor de dezvoltare — ce s-a implementat și de ce, nu doar ce există azi în cod.
 
+## 2026-12-01 — Securitate: `cross-spawn` (doar `package-lock.json`)
+
+`npm audit fix` (7.0.6 → 7.1.2), pentru o vulnerabilitate critică publicată la 2026-12-01 ([GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m): injectare de comenzi pe **Windows**, la rularea fișierelor batch; reparată în 7.1.0). După: `npm ci`, `npm ls`, `check:all` și build local trec; `npm audit`: 0 critice și 0 high.
+
 ## Faza A — Fundație + 4 verticale CRUD
 
 Trecerea de la storage local (`localStorage`) la persistență reală server-side.
