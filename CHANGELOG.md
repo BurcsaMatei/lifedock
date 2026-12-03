@@ -2,6 +2,10 @@
 
 Istoricul fazelor de dezvoltare — ce s-a implementat și de ce, nu doar ce există azi în cod.
 
+## 2026-12-03 — Securitate: `terser` (doar `package-lock.json`)
+
+`npm audit fix`: `terser` → 5.51.4, pentru o vulnerabilitate moderată ([GHSA-6jpm-p5cq-9q44](https://github.com/advisories/GHSA-6jpm-p5cq-9q44): scurgere de cod sursă prin source maps de intrare). Unealtă de build, adusă de lanțul de build. `npm audit` 0.
+
 ## 2026-12-01 — Securitate: `cross-spawn` (doar `package-lock.json`)
 
 `npm audit fix` (7.0.6 → 7.1.2), pentru o vulnerabilitate critică publicată la 2026-12-01 ([GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m): injectare de comenzi pe **Windows**, la rularea fișierelor batch; reparată în 7.1.0). După: `npm ci`, `npm ls`, `check:all` și build local trec; `npm audit`: 0 critice și 0 high.
